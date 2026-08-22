@@ -1,10 +1,3 @@
-## Hi there 👋
-
-<!--
-**Iris-han0050/Iris-han0050** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 ## Hi there, I'm 李默含 (Mohan Li) 👋
 
 &gt; 2027届管理科学与工程硕士 | 数据分析 · 项目管理 · 运营优化
